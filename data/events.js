@@ -1,5 +1,5 @@
 window.EVENTS = {
-  "updated": "2026-11-19",
+  "updated": "2026-11-30",
   "items": [
     {
       "id": "manual-kkoma",
@@ -54,62 +54,6 @@ window.EVENTS = {
       ],
       "link": "https://blog.naver.com/badaikidsbook/224431811230",
       "since": "2026-10-22"
-    },
-    {
-      "id": "blog-224397104796",
-      "source": "blog",
-      "kind": "promo",
-      "tag": "출판사 이벤트 · 9/30(수) 마감",
-      "title": "도서출판 성우 9월 구매 혜택",
-      "body": "도서출판 성우 전집을 2질 구매하면 소전집 2질, 3질 구매하면 소전집 3질을 드려요. 영종 책바다 어린이서점만의 사은품과 자체 책육아 가이드북 혜택도 함께 받으실 수 있어요.",
-      "meta": "2질 구매 시 소전집 2질, 3질 구매 시 소전집 3질 증정",
-      "image": "images/events/blog-224397104796.jpg",
-      "start": "2026-09-01",
-      "end": "2026-09-30",
-      "posted": "2026-09-01",
-      "link": "https://blog.naver.com/badaikidsbook/224397104796"
-    },
-    {
-      "id": "blog-224397042339",
-      "source": "blog",
-      "kind": "promo",
-      "tag": "9월 이벤트 · 9/30(수) 마감",
-      "title": "9월 아람북스 구매 이벤트",
-      "body": "9월 한 달간 아람북스 전집 구매 시 풍성한 사은품을 드려요. 자연이All 예약 판매 혜택과 2질 이상 구매 시 소전집을 추가로 증정하는 2+2 이벤트가 진행돼요. 첫 구매 고객이나 전집별 전용 특별 선물도 준비되어 있어요.",
-      "meta": "자연이All 예약판매 및 2+2 소전집 증정",
-      "image": "images/events/blog-224397042339.jpg",
-      "start": "2026-09-01",
-      "end": "2026-09-30",
-      "posted": "2026-09-01",
-      "link": "https://blog.naver.com/badaikidsbook/224397042339"
-    },
-    {
-      "id": "blog-224396980113",
-      "source": "blog",
-      "kind": "promo",
-      "tag": "9월 구매 이벤트",
-      "title": "그레이트북스 9월 구매 혜택 이벤트",
-      "body": "그레이트북스 전집 구매 시 2+2 사은품과 질수별 선물을 드려요. 놀라운 자연 구매 시 원목 퍼즐과 동물도감, 서점 자체 워크북 파일과 가이드북도 함께 챙겨드려요.",
-      "meta": "선착순 사은품 증정 및 온누리·이음카드 결제 가능",
-      "image": "images/events/blog-224396980113.jpg",
-      "start": "2026-09-01",
-      "end": "2026-09-30",
-      "posted": "2026-09-01",
-      "link": "https://blog.naver.com/badaikidsbook/224396980113"
-    },
-    {
-      "id": "blog-224399457547",
-      "source": "blog",
-      "kind": "promo",
-      "tag": "사전예약 · 9/30(수) 마감",
-      "title": "이야기꽃할망 개정판 사전예약",
-      "body": "그레이트북스의 대표 전래동화 이야기꽃할망 개정판 사전예약을 진행해요. 예약 구매 고객에게 우당탕탕 시간 여행 소전집을 선물로 드려요. 서점 자체 사은품과 책육아 가이드북도 함께 챙겨드려요.",
-      "meta": "390,000원",
-      "image": "images/events/blog-224399457547.jpg",
-      "start": "2026-09-01",
-      "end": "2026-09-30",
-      "posted": "2026-09-03",
-      "link": "https://blog.naver.com/badaikidsbook/224399457547"
     },
     {
       "id": "blog-224428000069",
