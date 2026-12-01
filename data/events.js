@@ -1,5 +1,5 @@
 window.EVENTS = {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "items": [
     {
       "id": "manual-kkoma",
@@ -203,6 +203,62 @@ window.EVENTS = {
       "end": "",
       "posted": "2026-11-19",
       "link": "https://blog.naver.com/badaikidsbook/224483128142"
+    },
+    {
+      "id": "blog-224499423571",
+      "source": "blog",
+      "kind": "promo",
+      "tag": "사전예약 · 12/31(목) 마감",
+      "title": "사회특공대 사전예약 이벤트",
+      "body": "아람북스의 신간 사회특공대 사전예약이 오픈되었어요. 기간 내에 구매하시면 삼국유사 삼국사기 10권을 사은품으로 드려요.",
+      "meta": "기간: 12월 1일 ~ 12월 31일",
+      "image": "images/events/blog-224499423571.jpg",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "posted": "2026-12-01",
+      "link": "https://blog.naver.com/badaikidsbook/224499423571"
+    },
+    {
+      "id": "blog-224499418263",
+      "source": "blog",
+      "kind": "promo",
+      "tag": "출판사 이벤트 · 12/31(목) 마감",
+      "title": "도서출판 성우 12월 구매 혜택",
+      "body": "릴라팝 또는 꿈틀이 첫 과학 구매 시 소전집을 1질 증정해 드려요. 2질이나 3질을 동시 구매하면 소전집도 그에 맞춰 추가로 받을 수 있어요.",
+      "meta": "2026.12.01 ~ 2026.12.31",
+      "image": "images/events/blog-224499418263.jpg",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "posted": "2026-12-01",
+      "link": "https://blog.naver.com/badaikidsbook/224499418263"
+    },
+    {
+      "id": "blog-224499315686",
+      "source": "blog",
+      "kind": "promo",
+      "tag": "12월 출판사 이벤트 · 12/31(목) 마감",
+      "title": "12월 그레이트북스 구매 혜택",
+      "body": "12월 한 달 동안 그레이트북스 전집 구매 고객에게 특별한 사은품과 서점 증정 혜택을 드려요. 과학공룡 개정판 사전예약과 다양한 혜택을 놓치지 마세요.",
+      "meta": "2026-12-01 ~ 2026-12-31",
+      "image": "images/events/blog-224499315686.jpg",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "posted": "2026-12-01",
+      "link": "https://blog.naver.com/badaikidsbook/224499315686"
+    },
+    {
+      "id": "blog-224499303951",
+      "source": "blog",
+      "kind": "promo",
+      "tag": "12월 구매 이벤트 · 12/31(목) 마감",
+      "title": "12월 아람북스 구매 혜택",
+      "body": "12월 한 달 동안 아람 전집을 구매하시는 분들께 소전집 증정 및 똑똑 블록 달력을 드려요. 사회특공대 사전예약 시 삼국유사 삼국사기 10권을 추가로 증정해요.",
+      "meta": "기간: 12월 1일 ~ 12월 31일",
+      "image": "images/events/blog-224499303951.jpg",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "posted": "2026-12-01",
+      "link": "https://blog.naver.com/badaikidsbook/224499303951"
     }
   ]
 };
