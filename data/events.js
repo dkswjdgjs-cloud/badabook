@@ -1,5 +1,5 @@
 window.EVENTS = {
-  "updated": "2026-12-01",
+  "updated": "2026-12-31",
   "items": [
     {
       "id": "manual-kkoma",
@@ -54,34 +54,6 @@ window.EVENTS = {
       ],
       "link": "https://blog.naver.com/badaikidsbook/224431811230",
       "since": "2026-10-22"
-    },
-    {
-      "id": "blog-224428000069",
-      "source": "blog",
-      "kind": "promo",
-      "tag": "10월 출판사 이벤트",
-      "title": "그레이트북스 10월 구매 혜택",
-      "body": "그레이트북스 전집 구매 시 전용 사은품과 서점 자체 사은품을 드려요. 놀라운 자연 구매 시 원목 퍼즐과 동물도감, 자체 워크북 파일과 가이드북을 함께 드려요. 다질 구매 시 소전집과 다양한 용품 혜택도 만나보세요.",
-      "meta": "10.1(목) ~ 10.31(토)",
-      "image": "images/events/blog-224428000069.jpg",
-      "start": "2026-10-01",
-      "end": "2026-10-31",
-      "posted": "2026-10-01",
-      "link": "https://blog.naver.com/badaikidsbook/224428000069"
-    },
-    {
-      "id": "blog-224427963395",
-      "source": "blog",
-      "kind": "promo",
-      "tag": "출판사 이벤트 · 10/31(토) 마감",
-      "title": "10월 아람북스 전집 구매 이벤트",
-      "body": "자연이All 예약 판매 구매 시 밸런스 트리 세트를 드려요. 수학특공대나 호호랜드 등 전집 구매 시 특별 사은품과 전집 2질 이상 구매 시 소전집 더블 증정 혜택을 드려요.",
-      "meta": "2026.10.01 ~ 2026.10.31",
-      "image": "images/events/blog-224427963395.jpg",
-      "start": "2026-10-01",
-      "end": "2026-10-31",
-      "posted": "2026-10-01",
-      "link": "https://blog.naver.com/badaikidsbook/224427963395"
     },
     {
       "id": "blog-224456793617",
