@@ -1,5 +1,5 @@
 window.EVENTS = {
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "items": [
     {
       "id": "manual-kkoma",
@@ -112,20 +112,6 @@ window.EVENTS = {
       "link": "https://blog.naver.com/badaikidsbook/224460955643"
     },
     {
-      "id": "blog-224462268274",
-      "source": "blog",
-      "kind": "promo",
-      "tag": "11월 신간 출시 · 주문 이벤트",
-      "title": "베이비올 명화음악 리뉴얼",
-      "body": "베이비올 명화음악이 리뉴얼되어 새롭게 출시되었어요. 11월 한정 사은품과 서점 추가 혜택을 놓치지 마세요.",
-      "meta": "399,000원 / 11월 한정 사은품 증정",
-      "image": "images/events/blog-224462268274.jpg",
-      "start": "2026-11-02",
-      "end": "",
-      "posted": "2026-11-02",
-      "link": "https://blog.naver.com/badaikidsbook/224462268274"
-    },
-    {
       "id": "blog-224463347465",
       "source": "blog",
       "kind": "promo",
@@ -231,6 +217,48 @@ window.EVENTS = {
       "end": "2026-12-31",
       "posted": "2026-12-01",
       "link": "https://blog.naver.com/badaikidsbook/224499303951"
+    },
+    {
+      "id": "blog-224539203053",
+      "source": "blog",
+      "kind": "promo",
+      "tag": "출판사 이벤트 · 1/31(일) 마감",
+      "title": "2027년 1월 그레이트북스 혜택",
+      "body": "내친구 사회공룡이나 과학공룡 구매 고객에게 우당탕탕 시간여행을 드려요. 2질 이상 구매 시 블루투스 어린이 헤드셋을 추가로 증정해요.",
+      "meta": "2027년 1월 1일 ~ 1월 31일",
+      "image": "images/events/blog-224539203053.jpg",
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "posted": "2027-01-01",
+      "link": "https://blog.naver.com/badaikidsbook/224539203053"
+    },
+    {
+      "id": "blog-224539192703",
+      "source": "blog",
+      "kind": "promo",
+      "tag": "1월 프로모션 · 1/31(일) 마감",
+      "title": "아람북스 1월 구매 이벤트",
+      "body": "아람 전집을 구매하시는 분들께 풍성한 사은품을 드려요. 베이비올 아기, 플레이올 영어, 자연이All 등 전집별 특별 혜택을 확인해 보세요.",
+      "meta": "2027년 1월 1일 ~ 1월 31일",
+      "image": "images/events/blog-224539192703.jpg",
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "posted": "2027-01-01",
+      "link": "https://blog.naver.com/badaikidsbook/224539192703"
+    },
+    {
+      "id": "blog-224539185333",
+      "source": "blog",
+      "kind": "promo",
+      "tag": "1월 출판사 이벤트 · 01/31(일) 마감",
+      "title": "도서출판 성우 1월 구매 혜택",
+      "body": "도서출판 성우 전집 구매 시 소전집을 증정하는 특별 혜택을 드려요. 릴라팝 구매 시 1질, 2질 또는 3질 동시 구매 시 수량에 맞춰 소전집을 추가로 증정해요. 선착순 한정 수량으로 진행되니 서둘러 문의해 주세요.",
+      "meta": "2027.01.01(금) ~ 2027.01.31(일)",
+      "image": "images/events/blog-224539185333.jpg",
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "posted": "2027-01-01",
+      "link": "https://blog.naver.com/badaikidsbook/224539185333"
     }
   ]
 };
